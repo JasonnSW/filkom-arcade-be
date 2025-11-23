@@ -1,0 +1,13 @@
+.git
+pb_data
+pocketbase
+pocketbase-ub
+pocketbase-ub.exe
+*.exe
+*.so
+*.dll
+*.dylib
+*.test
+*.out
+go.sum
+vendor/
