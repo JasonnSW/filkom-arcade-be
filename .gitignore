@@ -11,3 +11,4 @@ pocketbase-ub.exe
 *.out
 go.sum
 vendor/
+pb_data/
